@@ -3,25 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>O Meu Portfólio</title>
+    <title>Beatriz Sousa | Portfólio</title>
+    <meta name="description" content="Portfólio de Beatriz Pinto de Sousa, mestranda em Engenharia Informática na UTAD. Desenvolvimento web e mobile com ASP.NET, C#, SQL Server, React e Flutter.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Beatriz Sousa | Portfólio">
+    <meta property="og:description" content="Mestranda em Engenharia Informática na UTAD. Desenvolvo aplicações web em produção na universidade, com ASP.NET, C# e SQL Server, e projetos mobile em Flutter.">
+    <meta property="og:url" content="https://o-meu-portfolio.vercel.app/">
+    <meta property="og:image" content="https://o-meu-portfolio.vercel.app/eu.jpg">
+    <meta property="og:locale" content="pt_PT">
+    <meta name="twitter:card" content="summary">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
-    <script>
-        const toggle = document.getElementById("theme-toggle");
 
-        toggle.addEventListener("change", () => {
-        const isDark = toggle.checked;
-        document.body.classList.toggle("dark-mode", isDark);
-        document.querySelector("header").classList.toggle("dark-mode", isDark);
-        document.querySelector("footer").classList.toggle("dark-mode", isDark);
-        document.querySelectorAll('.project, .card').forEach(el => el.classList.toggle("dark-mode", isDark));
-        localStorage.setItem('theme', isDark ? 'dark' : 'light');
-        });
-
-    </script>
 
 
 
@@ -36,6 +31,7 @@
     <nav>
       <ul>
         <li><a href="#projects">Projetos</a></li>
+        <li><a href="#experience">Experiência</a></li>
         <li><a href="#about">Sobre Mim</a></li>
         <li><a href="#contact">Contacto</a></li>
       </ul>
@@ -48,7 +44,7 @@
       <div class="theme-switch__clouds"></div>
       <div class="theme-switch__stars-container">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 55" fill="none">
-          <path fill="currentColor" d="M135.831...Z"/>
+          <circle fill="currentColor" cx="14" cy="12" r="2.6"/><circle fill="currentColor" cx="38" cy="30" r="1.6"/><circle fill="currentColor" cx="56" cy="10" r="2.2"/><circle fill="currentColor" cx="74" cy="38" r="3"/><circle fill="currentColor" cx="92" cy="16" r="1.5"/><circle fill="currentColor" cx="108" cy="34" r="2.2"/><circle fill="currentColor" cx="124" cy="12" r="2.8"/><circle fill="currentColor" cx="26" cy="44" r="1.4"/><circle fill="currentColor" cx="134" cy="42" r="1.6"/>
         </svg>
       </div>
       <div class="theme-switch__circle-container">
@@ -67,6 +63,19 @@
 </header>
 
     
+    <section id="hero">
+      <p class="hero-eyebrow">Engenharia Informática · Web &amp; Mobile</p>
+      <h2 class="hero-title">Olá, sou a Beatriz Sousa</h2>
+      <p class="hero-lead">Mestranda em Engenharia Informática na UTAD. Desenvolvo aplicações web que estão <strong>em produção na universidade</strong>, com ASP.NET, C# e SQL Server, e projetos mobile em Flutter.</p>
+      <p class="hero-goal">Procuro integrar uma equipa criativa e tecnológica onde possa crescer e contribuir.</p>
+      <div class="hero-actions">
+        <a class="hero-btn hero-btn-primary" href="BeatrizSousaCV.pdf" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf"></i> Ver CV</a>
+        <a class="hero-btn" href="mailto:beatrizpintosousa.04@gmail.com"><i class="fas fa-envelope"></i> Contactar</a>
+        <a class="hero-btn" href="https://www.linkedin.com/in/beatriz-pinto-de-sousa/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+        <a class="hero-btn" href="https://github.com/bpds2004" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+      </div>
+    </section>
+
     <section id="projects">
 <h2 class="titulo-secao scroll-float" data-scroll-split="chars">Os Meus Projetos</h2>
         <div class="projects-layout">
@@ -79,83 +88,201 @@
                 alt="Boneca em estilo 3D"
               />
             </div>
-            <p class="animate__animated animate__backInLeft animate__delay-1s">Explore alguns dos meus projetos de desenvolvimento web e design de jogos abaixo! <i class="fas fa-rocket"></i></p>
+            <p class="animate__animated animate__backInLeft animate__delay-1s">Explora as aplicações que desenvolvo na UTAD e os meus projetos académicos e pessoais! <i class="fas fa-rocket"></i></p>
           </div>
 
-          <div class="projects-grid">
+          <div class="projects-column">
+            <h3 class="projects-subtitle scroll-reveal"><i class="fas fa-briefcase"></i> Projetos Profissionais</h3>
+            <p class="projects-intro scroll-reveal">Aplicações web institucionais da UTAD em que trabalho, do levantamento de requisitos à manutenção após a entrada em produção. Por serem de uso interno da universidade, não têm demonstração pública.</p>
+
+            <div class="projects-grid projects-grid-pro">
+              <article class="project project-pro project-featured scroll-reveal">
+                <div class="pro-head"><i class="fas fa-kit-medical"></i><span class="badge-prod">Em produção</span></div>
+                <h3>GESSICAPS</h3>
+                <p class="pro-client">Pró-Reitoria para a Saúde e Bem-Estar · responsável pelo desenvolvimento</p>
+                <p>Plataforma de gestão do Sistema Interno de Caixas de Primeiros Socorros (SICAPS) da UTAD: registo e monitorização das caixas, do seu conteúdo e dos pedidos de reposição, com estatísticas, histórico e auditoria de utilizadores.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET MVC 5</li><li>.NET Framework 4.8</li><li>SQL Server</li></ul>
+              </article>
+
+              <article class="project project-pro project-featured scroll-reveal">
+                <div class="pro-head"><i class="fas fa-futbol"></i><span class="badge-prod">Em produção</span></div>
+                <h3>CAMPOS · UEIED (SASUTAD)</h3>
+                <p class="pro-client">Pró-Reitoria para a Saúde e Bem-Estar · responsável pelo desenvolvimento</p>
+                <p>Plataforma de reserva dos espaços, instalações e equipamentos desportivos da UTAD: reservas, pagamentos e gestão de utilizadores, com backoffice de administração separado (rede restrita), painel para os seguranças e autenticação com MFA.</p>
+                <ul class="tech-tags"><li>ASP.NET Core 8</li><li>Razor Pages</li><li>Entity Framework Core</li><li>SQL Server</li><li>API Nónio</li></ul>
+              </article>
+
+              <article class="project project-pro scroll-reveal">
+                <div class="pro-head"><i class="fas fa-chart-line"></i><span class="badge-prod">Em produção</span></div>
+                <h3>gesSIADAP</h3>
+                <p class="pro-client">Serviços de Informática da UTAD (SSIC)</p>
+                <p>Aplicação institucional de apoio à gestão dos processos de avaliação do desempenho (SIADAP) na UTAD.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET</li><li>SQL Server</li></ul>
+              </article>
+
+              <article class="project project-pro scroll-reveal">
+                <div class="pro-head"><i class="fas fa-globe"></i><span class="badge-prod">Em produção</span></div>
+                <h3>GesSites</h3>
+                <p class="pro-client">Serviços de Informática da UTAD (SSIC)</p>
+                <p>Gestão de sites institucionais: páginas, notícias, avisos, documentos e galerias, com área pública e backoffice para administração dos conteúdos.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET MVC</li><li>.NET Framework 4.8</li><li>SQL Server</li></ul>
+              </article>
+
+              <article class="project project-pro scroll-reveal">
+                <div class="pro-head"><i class="fas fa-chalkboard-user"></i><span class="badge-prod">Em produção</span></div>
+                <h3>GesForm</h3>
+                <p class="pro-client">Serviços de Informática da UTAD (SSIC)</p>
+                <p>Gestão de formações da UTAD, com área pública e backoffice para configuração de formações, gestão de utilizadores e consulta de estatísticas.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET MVC</li><li>.NET Framework 4.8</li><li>SQL Server</li></ul>
+              </article>
+
+              <article class="project project-pro scroll-reveal">
+                <div class="pro-head"><i class="fas fa-file-contract"></i><span class="badge-prod">Em produção</span></div>
+                <h3>GesContratos</h3>
+                <p class="pro-client">Serviços de Informática da UTAD (SSIC)</p>
+                <p>Gestão de contratos e processos de compra, produtos, documentos e importações, com administração de utilizadores, registo de erros e auditoria.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET MVC / Razor</li><li>SQL Server</li></ul>
+              </article>
+
+              <article class="project project-pro scroll-reveal">
+                <div class="pro-head"><i class="fas fa-clipboard-list"></i><span class="badge-prod">Em produção</span></div>
+                <h3>GesPre</h3>
+                <p class="pro-client">Serviços de Informática da UTAD (SSIC)</p>
+                <p>Gestão de consultas preliminares, fornecedores, produtos e classificações; área pública para respostas e backoffice com histórico e administração de utilizadores.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET MVC</li><li>.NET Framework 4.8</li><li>SQL Server</li></ul>
+              </article>
+
+              <article class="project project-pro scroll-reveal">
+                <div class="pro-head"><i class="fas fa-comments"></i><span class="badge-prod">Em produção</span></div>
+                <h3>Participe</h3>
+                <p class="pro-client">Serviços de Informática da UTAD (SSIC)</p>
+                <p>Plataforma de audiências públicas: consulta e submissão de participações na área pública; criação e gestão de audiências e utilizadores no backoffice.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET MVC</li><li>Razor</li><li>SQL Server</li></ul>
+              </article>
+
+              <article class="project project-pro scroll-reveal">
+                <div class="pro-head"><i class="fas fa-circle-question"></i><span class="badge-prod">Em produção</span></div>
+                <h3>HowTo</h3>
+                <p class="pro-client">Serviços de Informática da UTAD (SSIC)</p>
+                <p>Publicação de conteúdos e procedimentos de apoio, organizados por categorias, com backoffice para gerir publicações, categorias e acessos administrativos.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET MVC</li><li>.NET Framework 4.8</li><li>SQL Server</li></ul>
+              </article>
+
+              <article class="project project-pro scroll-reveal">
+                <div class="pro-head"><i class="fas fa-magnifying-glass"></i><span class="badge-prod">Em produção</span></div>
+                <h3>Apps</h3>
+                <p class="pro-client">Serviços de Informática da UTAD (SSIC)</p>
+                <p>Portal pesquisável das aplicações, sites e serviços digitais da UTAD, organizado por áreas institucionais.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET MVC / Razor</li><li>SQL Server</li></ul>
+              </article>
+
+              <article class="project project-pro scroll-reveal">
+                <div class="pro-head"><i class="fas fa-paw"></i></div>
+                <h3>GesVet</h3>
+                <p class="pro-client">UTAD · Mestrado Integrado em Medicina Veterinária</p>
+                <p>Digitalização do Livro de Competências do MIMV: registo e validação de competências nas áreas de alunos e backoffice; certificados públicos em PDF com QR code.</p>
+                <ul class="tech-tags"><li>C#</li><li>ASP.NET MVC 5</li><li>.NET Framework 4.8</li><li>SQL Server</li><li>Stored Procedures</li><li>PDF + QR code</li></ul>
+              </article>
+            </div>
+
+            <h3 class="projects-subtitle scroll-reveal"><i class="fas fa-flask"></i> Projetos Académicos e Pessoais</h3>
+
+            <div class="projects-grid">
             <div class="project scroll-reveal">
-                <img src="project1.jpg" alt="Projeto 1" >
+                <img src="aulyn.png" alt="Aulyn">
+                <h3>Aulyn</h3>
+                <p>Sistema operativo académico para estudantes universitários: organiza aulas, avaliações e prazos e ajuda a saber o que estudar, quando e como. Disponível para Android e Windows.</p>
+                <ul class="tech-tags"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Drift (SQLite)</li><li>Supabase</li></ul>
+                <button onclick="openCode('aulyn')">Ver Site</button>
+            </div>
+            <div class="project scroll-reveal">
+                <img src="project1.jpg" alt="Netflix Clone">
                 <h3>Netflix Clone</h3>
                 <p>Um projeto que simula a interface da Netflix, incluindo a exibição de cards de filmes e séries.</p>
+                <ul class="tech-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
                 <button onclick="openCode('netflix')">Ver Interface</button>
             </div>
             <div class="project scroll-reveal">
-                <img src="licordgraca.png" alt="projeto 2">
+                <img src="licordgraca.png" alt="Site Licor Dª Graça">
                 <h3>Site Licor Dª Graça</h3>
                 <p>O site da Licor D'Graça é uma plataforma online projetada para destacar e vender os licores artesanais da marca.</p>
+                <ul class="tech-tags"><li>HTML</li><li>CSS</li></ul>
                 <button onclick="openCode('licor')">Ver Interface</button>
             </div>
-           
+
             <div class="project scroll-reveal">
-                <img src="expenseflow.png" alt="Projeto 6">
+                <img src="expenseflow.png" alt="Expenseflow">
                 <h3>Expenseflow</h3>
                 <p>Aplicação de gestão financeira para empresas, permitindo o registo de despesas e a visualização de estatísticas.</p>
+                <ul class="tech-tags"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>Tailwind CSS</li></ul>
                 <button onclick="openCode('expenseflow')">Ver Interface</button>
             </div>
             <div class="project scroll-reveal">
-                <img src="okt_logo.png" alt="projeto 7">
+                <img src="okt_logo.png" alt="Site OKT">
                 <h3>Site OKT</h3>
                 <p>Website estático em Next.js para apresentação do projeto OKT (OncoKit Test) focado em oncologia.</p>
+                <ul class="tech-tags"><li>Next.js</li><li>TypeScript</li></ul>
                 <button onclick="openCode('okt')">Ver Interface</button>
             </div>
-            
+
              <div class="project scroll-reveal">
-                <img src="medtech-main/medtech.jpg" alt="projeto 6">
+                <img src="medtech-main/medtech.jpg" alt="MedTech">
                 <h3>MedTech</h3>
-                <p>App móvel em Flutter para gestão de dados médicos e marcações</p>
+                <p>App móvel em Flutter para gestão de dados médicos e marcações.</p>
+                <ul class="tech-tags"><li>Flutter</li><li>Dart</li></ul>
                 <button onclick="openCode('medtech')">Descarregar APK</button>
             </div>
             <div class="project scroll-reveal">
-                <img src="sicaps.png" alt="projeto 6">
-                <h3>SICAPS</h3>
-                <p>Aplicação de gestão de caixas de primeiros socorros duma universidade em React</p>
-                <button onclick="openCode('sicaps')">Ver Interface</button>
-            </div>
-            <div class="project scroll-reveal"> 
-                <img src="atlas.png" alt="projeto 8">
+                <img src="atlas.png" alt="The Lost Atlas">
                 <h3>The Lost Atlas</h3>
                 <p>Jogo de cultura geral, onde o jogador explora diferentes regiões do mundo respondendo a perguntas.</p>
-                <button onclick="openCode('atlas')">ver Interface</button>
+                <ul class="tech-tags"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>SQL Server</li></ul>
+                <button onclick="openCode('atlas')">Ver Interface</button>
             </div>
             <div class="project scroll-reveal">
-                <img src="bot.png" alt="projeto 7">
+                <img src="bot.png" alt="ChatBot UTAD">
                 <h3>ChatBot UTAD</h3>
-                <p>Chatbot académico em HTML com base no regulamento pedagógico da UTAD</p>
+                <p>Chatbot académico com base no regulamento pedagógico da UTAD.</p>
+                <ul class="tech-tags"><li>React</li><li>Vite</li><li>Fuse.js</li></ul>
                 <button onclick="openCode('chatbot')">Ver Interface</button>
             </div>
-            <!-- <div class="project scroll-reveal">
-                <img src="jogo da minhoca.png" alt="Projeto 4">
-                <h3>Snake Game</h3>
-                <p>Uma recriação do clássico jogo da "cobra". O jogador controla a cobra que cresce ao comer a maçã, enquanto evita colidir consigo mesma.</p>
-                <button onclick="openCode('minhoca')">Ver Interface</button>
-                
             </div>
-            <div class="project scroll-reveal">
-                <img src="ping_pong.jpg" alt="Projeto 5">
-                <h3>Ping Pong</h3>
-                <p>Um jogo de Ping Pong onde dois jogadores controlam as raquetes para rebater a bola. Possui um placar para monitorar os pontos de cada jogador.</p>
-                <button onclick="openCode('pingpong')">Ver Código em pyhton</button>
-            </div>
-            <div class="project scroll-reveal">
-                <img src="project2.jpg" alt="Projeto 3">
-                <h3>Calculadora</h3>
-                <p>Uma aplicação de calculadora simples, mas funcional que permite realizar operações matemáticas básicas .</p>
-                <button onclick="openCode('calculadora')">Ver Código Python</button>
-            </div> -->
           </div>
         </div>
+    </section>
 
-        
+    <section id="experience">
+      <h2 class="titulo-secao scroll-float" data-scroll-split="chars">Experiência Profissional</h2>
+
+      <div class="timeline">
+        <article class="exp-item scroll-reveal">
+          <span class="exp-date">Abril de 2026 – atualidade · UTAD, Vila Real</span>
+          <h3>Bolseira – Serviços de Informática da UTAD (SSIC)</h3>
+          <ul>
+            <li>Desenvolvimento e manutenção de <strong>8 aplicações web institucionais</strong> da UTAD (gesSIADAP, GesSites, GesForm, GesContratos, GesPre, Participe, HowTo e Apps), todas em produção e utilizadas diariamente.</li>
+            <li>Implementação e adaptação de interfaces e conteúdos web de acordo com requisitos institucionais, em <strong>ASP.NET (MVC e Razor Pages), C# e SQL Server</strong>.</li>
+          </ul>
+        </article>
+
+        <article class="exp-item scroll-reveal">
+          <span class="exp-date">2025 – atualidade · UTAD, Vila Real</span>
+          <h3>Desenvolvimento de aplicações para a Pró-Reitoria para a Saúde e Bem-Estar</h3>
+          <ul>
+            <li>Responsável pelo desenvolvimento das plataformas <strong>GESSICAPS</strong> e <strong>CAMPOS (SASUTAD)</strong>, ambas em funcionamento na universidade.</li>
+            <li>Levantamento de requisitos com a Pró-Reitoria, desenho da base de dados, desenvolvimento full-stack e acompanhamento após a entrada em produção.</li>
+          </ul>
+        </article>
+
+        <article class="exp-item exp-process scroll-reveal">
+          <h3><i class="fas fa-arrows-spin"></i> Como trabalho</h3>
+          <ul>
+            <li><strong>Ciclo completo:</strong> levantamento e análise de requisitos, desenho da arquitetura, implementação frontend e backend, integração com bases de dados, testes e validação, publicação, manutenção e suporte.</li>
+            <li><strong>Metodologia ágil</strong>, em articulação com a direção dos SSIC, com documentação das diferentes fases.</li>
+            <li>Elaboração de <strong>manuais de utilização</strong> e documentação técnica de suporte às aplicações.</li>
+            <li>Utilização de <strong>IA generativa</strong> como ferramenta de apoio à análise, escrita e revisão de código, sempre com revisão, testes e validação humana antes da integração.</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
     
@@ -164,29 +291,27 @@
     <img class="img-thumbnail" src="eu.jpg" alt="Eu">
     <h2 class="scroll-float" data-scroll-split="chars">Sobre Mim</h2>
 
-    <p>Olá, sou a <strong>Beatriz Sousa</strong>, licenciada em Engenharia Informática e atualmente a frequentar o Mestrado de Engenharia Informática na Universidade de Trás-os-Montes e Alto Douro (UTAD).</p>
-    
-    <p>No último ano, desempenhei a função de <strong>vice-presidente do Núcleo de Estudantes de Engenharia Informática</strong>, onde colaborei na organização de eventos, workshops e iniciativas académicas para fomentar o crescimento da comunidade estudantil, como por exemplo, a <strong>Utad Summit</strong>.</p>
-    
-    <p>Sou apaixonada pelo mundo do desenvolvimento web e do design de jogos. Gosto de transformar ideias em soluções digitais funcionais, com foco na experiência do utilizador e na estética visual.</p>
-    
-    <p>Tenho experiência em <strong>desenvolvimento front-end</strong> (HTML, CSS, JavaScript, Flutter) e também em <strong>projetos com impacto social e académico</strong>, desde websites institucionais a aplicações movéis educativas e informativas.</p>
-    
-    <p>Considero-me uma pessoa <strong>criativa, determinada e organizada</strong>, com espírito de equipa e vontade constante de aprender. Estou sempre pronta a abraçar novos desafios que me permitam crescer pessoal e profissionalmente.</p>
-    
-    <p>Procuro oportunidades em áreas como <strong>desenvolvimento web, movél e UX/UI design</strong>, onde possa aplicar os meus conhecimentos técnicos, criatividade e capacidade de comunicação.</p>
+    <p>Olá, sou a <strong>Beatriz Sousa</strong>, licenciada em Engenharia Informática e atualmente mestranda em Engenharia Informática na Universidade de Trás-os-Montes e Alto Douro (UTAD), com interesse em <strong>Engenharia Web e Mobile</strong> e <strong>Engenharia de Software</strong>.</p>
+
+    <p>Desenvolvo aplicações que estão atualmente <strong>em funcionamento na UTAD</strong>: sou bolseira dos <strong>Serviços de Informática (SSIC)</strong>, onde desenvolvo e mantenho 8 aplicações web institucionais, e sou responsável pelas plataformas <strong>GESSICAPS</strong> e <strong>CAMPOS (SASUTAD)</strong> para a Pró-Reitoria para a Saúde e Bem-Estar.</p>
+
+    <p>Trabalho sobretudo com <strong>ASP.NET (MVC e Razor Pages), C# e SQL Server</strong>, e tenho também experiência em <strong>front-end e mobile</strong> (HTML, CSS, JavaScript, React, Angular e Flutter). Gosto de acompanhar um projeto do levantamento de requisitos até à entrada em produção, com foco na experiência do utilizador.</p>
+
+    <p>Fui <strong>vice-presidente do Núcleo de Estudantes de Engenharia Informática (NEEI)</strong>, onde coordenei a equipa e ajudei a organizar eventos como a <strong>UTAD Summit</strong>, e integro a organização das <strong>JEI '26</strong>.</p>
+
+    <p>Considero-me uma pessoa <strong>responsável, organizada e com elevada capacidade de aprendizagem</strong>, com espírito de equipa. Procuro integrar equipas criativas e tecnológicas onde possa crescer e contribuir.</p>
 
 <!-- EXPERIÊNCIA -->
-<h2 style="margin-top: 3rem;" class="scroll-float" data-scroll-split="chars">🌟 Destaques e Experiência</h2>
-<div class="cards">
+<h2 style="margin-top: 3rem;" class="scroll-float" data-scroll-split="chars">🌟 Gestão e Liderança</h2>
+<div class="cards cards-stack">
   <div class="card scroll-reveal">
     <div class="blob"></div>
     <div class="bg">
       <h3>🌟 Destaques</h3>
       <ul>
-        <li>Participação ativa na organização da <strong>JEI '26</strong>, o maior evento tecnológico e académico da UTAD.</li>
-        <li><strong>Vice-presidente</strong> do Núcleo de Estudantes de Engenharia Informática da UTAD no ano letivo 2024/2025, com foco em organização de eventos e desenvolvimento de projetos académicos.</li>
-        <li><strong>Secretária</strong> do departamento Recreativo do Núcleo de Estudantes de Engenharia Informática no ano letivo 2023/2024.</li>
+        <li>Organização das <strong>JEI '26</strong> – Jornadas de Engenharia Informática: planeamento do evento e relação com empresas.</li>
+        <li><strong>Vice-presidente</strong> do NEEI (Núcleo de Estudantes de Engenharia Informática) em 2024/2025: coordenação da equipa, organização da UTAD Summit e representação dos estudantes.</li>
+        <li><strong>Secretária</strong> do Departamento Recreativo do NEEI em 2023/2024: planeamento de atividades sociais e recreativas.</li>
       </ul>
     </div>
   </div>
@@ -194,12 +319,10 @@
   <div class="card scroll-reveal">
     <div class="blob"></div>
     <div class="bg">
-      <h3>🧠 Competências Digitais</h3>
-      <p>Microsoft Office, GitHub, VS Code, Redes Sociais, Canva, facilidade de adaptação tecnológica.</p>
-      <h3>💼 Experiência</h3>
-      <p>Desenvolvimento Web Frontend, criação de interfaces, participação em projetos académicos e pessoais.</p>
+      <h3>🤝 Soft Skills</h3>
+      <ul class="tech-tags tech-tags-center"><li>Organização</li><li>Liderança</li><li>Trabalho em equipa</li><li>Aprendizagem rápida</li></ul>
       <h3>🎯 Objetivos</h3>
-      <p>Desenvolver competências em desenvolvimento web e mobile, e contribuir para projetos inovadores.</p>
+      <p>Integrar uma equipa de desenvolvimento web ou mobile e contribuir para produtos usados por pessoas reais.</p>
     </div>
   </div>
 </div>
@@ -214,43 +337,17 @@
     <div class="card scroll-reveal">
       <div class="blob"></div>
       <div class="bg">
-        <div class="skills">
-          <div class="skill">
-            <span>HTML</span>
-            <div class="progress"><div data-width="100%"></div></div>
-          </div>
-          <div class="skill">
-            <span>CSS</span>
-            <div class="progress"><div data-width="100%"></div></div>
-          </div>
-          <div class="skill">
-            <span>JavaScript</span>
-            <div class="progress"><div data-width="100%"></div></div>
-          </div>
-          <div class="skill">
-            <span>React</span>
-            <div class="progress"><div data-width="100%"></div></div>
-          </div>
-          <div class="skill">
-            <span>Angular</span>
-            <div class="progress"><div data-width="80%"></div></div>
-          </div>
-          <div class="skill">
-            <span>Python</span>
-            <div class="progress"><div data-width="85%"></div></div>
-          </div>
-          <div class="skill">
-            <span>Wordpress</span>
-            <div class="progress"><div data-width="75%"></div></div>
-          </div>
-          <div class="skill">
-            <span>Flutter</span>
-            <div class="progress"><div data-width="100%"></div></div>
-          </div>
-          <div class="skill">
-            <span>C++</span>
-            <div class="progress"><div data-width="70%"></div></div>
-          </div>
+        <div class="skill-groups">
+          <h3>Linguagens</h3>
+          <ul class="tech-tags"><li>C#</li><li>Python</li><li>C</li><li>C++</li><li>JavaScript</li></ul>
+          <h3>Web &amp; Backend</h3>
+          <ul class="tech-tags"><li>ASP.NET Core (Razor Pages)</li><li>ASP.NET MVC</li><li>Entity Framework Core</li><li>APIs REST</li></ul>
+          <h3>Front-End &amp; Mobile</h3>
+          <ul class="tech-tags"><li>HTML</li><li>CSS</li><li>React</li><li>Angular</li><li>Flutter</li><li>WordPress</li></ul>
+          <h3>Bases de Dados</h3>
+          <ul class="tech-tags"><li>SQL Server</li><li>T-SQL</li><li>Stored procedures</li></ul>
+          <h3>Ferramentas</h3>
+          <ul class="tech-tags"><li>Git</li><li>GitHub</li><li>Visual Studio</li><li>VS Code</li><li>Postman</li></ul>
         </div>
       </div>
     </div>
@@ -265,11 +362,11 @@
     <div class="bg">
       <h3>🎓 Licenciatura em Engenharia Informática</h3>
       <p>Universidade de Trás-os-Montes e Alto Douro</p>
-      <p style="font-size: clamp(0.5rem, calc(1rem - 1cm), 1.5rem);">(2022–2025)</p>
+      <p class="edu-date">(2022–2025)</p>
       
       <h3>🎓 Mestrado em Engenharia Informática</h3>
       <p>Universidade de Trás-os-Montes e Alto Douro </p>
-      <p style="font-size: clamp(0.5rem, calc(1rem - 1cm), 1.5rem);">(2025–atualidade)</p>
+      <p class="edu-date">(2025–2027)</p>
     </div>
   </div>
 
@@ -280,10 +377,10 @@
       <div class="language" data-lang="pt">
         <div class="lang-row"><span class="lang-name">Português</span><span class="lang-level">Nativo</span></div>
         <div class="lang-bar"><div class="lang-fill" data-width="100%" style="width:0%"></div></div>
-        <div class="lang-extra" style="display:none; font-size:0. ninerem; margin-top:0.4rem;">Uso diário em contexto pessoal e académico.</div>
+        <div class="lang-extra" style="display:none; font-size:0.9rem; margin-top:0.4rem;">Uso diário em contexto pessoal e académico.</div>
       </div>
       <div class="language" data-lang="en">
-        <div class="lang-row"><span class="lang-name">Inglês</span><span class="lang-level">Avançado</span></div>
+        <div class="lang-row"><span class="lang-name">Inglês</span><span class="lang-level">B2</span></div>
         <div class="lang-bar"><div class="lang-fill" data-width="85%" style="width:0%"></div></div>
         <div class="lang-extra" style="display:none; font-size:0.9rem; margin-top:0.4rem;">Leitura técnica, conversação e apresentações.</div>
       </div>
@@ -371,33 +468,46 @@
   </div>
 </div>
 
+<!-- VOLUNTARIADO -->
+<h2 style="margin-top: 3rem;" class="scroll-float" data-scroll-split="chars">🤝 Voluntariado</h2>
+<div class="cards">
+  <div class="card card-wide scroll-reveal">
+    <div class="blob"></div>
+    <div class="bg">
+      <p>Participação em campanhas de angariação de fundos e de apoio a famílias carenciadas.</p>
+      <ul class="tech-tags tech-tags-center"><li>Sorriso Formidável</li><li>Ajudaris</li><li>Entre os Rios</li><li>AIESEC</li><li>REFOOD</li></ul>
+    </div>
+  </div>
+</div>
+
 </div>
     <section id="contact">
     <h2 class="scroll-float" data-scroll-split="chars">Contactos</h2>
 
     <div class="social-card scroll-reveal">
         <span>Social</span>
-        <a class="social-link" href="https://www.linkedin.com/in/beatriz-pinto-de-sousa/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+        <a class="social-link" href="https://www.linkedin.com/in/beatriz-pinto-de-sousa/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
         <i class="fab fa-linkedin-in"></i>
         </a>
-        <a class="social-link" href="https://github.com/bpds2004" target="_blank" rel="noopener noreferrer" title="GitHub">
+        <a class="social-link" href="https://github.com/bpds2004" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
         <i class="fab fa-github"></i>
         </a>
-        <a class="social-link" href="BeatrizSousaCV.pdf" target="_blank" rel="noopener noreferrer" title="Currículo PDF">
+        <a class="social-link" href="BeatrizSousaCV.pdf" target="_blank" rel="noopener noreferrer" title="Currículo PDF" aria-label="Currículo em PDF">
         <i class="fas fa-file-pdf"></i>
         </a>
-        <a class="social-link" href="mailto:beatrizpintosousa.04@gmail.com" title="Email">
+        <a class="social-link" href="mailto:beatrizpintosousa.04@gmail.com" title="Email" aria-label="Enviar email">
         <i class="fas fa-envelope"></i>
         </a>
     </div>
     </section>
     <footer>
       <div class="footer-content">
-        <p>&copy; 2025 Beatriz Sousa · Feito com 💻 e ☕</p>
-        <p>Este portfólio é uma demonstração das minhas habilidades e projetos desenvolvidos ao longo da minha jornada académica e profissional.</p>
+        <p>&copy; 2026 Beatriz Sousa · Feito com 💻 e ☕</p>
+        <p class="footer-note">Projetos e experiência do meu percurso académico e profissional.</p>
         
       </div>
     </footer>
+  </div>
   </div>
     <script>
     window.onload = () => {
@@ -432,21 +542,6 @@
         document.querySelectorAll(".card, .project").forEach(el => el.classList.toggle("dark-mode", isDark));
         localStorage.setItem('theme', isDark ? 'dark' : 'light');
       });
-
-      const skills = document.querySelectorAll('.progress div');
-      const section = document.querySelector('.skills');
-
-      function animateSkills() {
-        const sectionPosition = section.getBoundingClientRect().top;
-        const screenPosition = window.innerHeight / 1.3;
-        if (sectionPosition < screenPosition) {
-          skills.forEach(skill => {
-            skill.style.width = skill.getAttribute('data-width');
-          });
-        }
-      }
-
-    window.addEventListener('scroll', animateSkills);
     };
 
    
@@ -584,86 +679,28 @@
     });
   </script>
 
-</body>
 
 <script>
     function openCode(project) {
       
 
       let urls = {
+            aulyn: 'https://bpds2004.github.io/aulyn-app/',
             netflix: 'perfis.html',
             licor: 'https://licordgraca.vercel.app/',
             chatbot: 'https://bot-academico-eight.vercel.app/',
             medtech: 'download-apk.html',
-            calculadora: 'https://github.com/bpds2004/Calculadora-Simples',
-            minhoca: 'snakegame.html',
-           sicaps: 'https://sicaps.vercel.app/',
             atlas: 'https://atlas.vercel.app/',
-            pingpong: 'https://github.com/bpds2004/Ping-Pong-simples',
             expenseflow: 'https://expenseflow-nine.vercel.app/login',
             okt: 'https://okt-lovat.vercel.app'
         };
 
         if (urls[project]) {
-            window.open(urls[project], '_blank', 'width=800,height=600');
+            window.open(urls[project], '_blank', 'noopener');
         } else {
             alert('Código não encontrado para este projeto.');
         }
     }
-
-
-    const toggleSwitch = document.getElementById('switch-toggle');
-
-    // Estado inicial baseado no localStorage
-    if (localStorage.getItem('theme') === 'dark') {
-    document.body.classList.add('dark-mode');
-    document.querySelector('header')?.classList.add('dark-mode');
-    document.querySelector('footer')?.classList.add('dark-mode');
-    document.querySelectorAll('.card, .project').forEach(el => el.classList.add('dark-mode'));
-    toggleSwitch.checked = true;
-    }
-
-    toggleSwitch.addEventListener('change', () => {
-    const isDark = toggleSwitch.checked;
-
-    document.body.classList.toggle('dark-mode', isDark);
-    document.querySelector('header')?.classList.toggle('dark-mode', isDark);
-    document.querySelector('footer')?.classList.toggle('dark-mode', isDark);
-    document.querySelectorAll('.card, .project').forEach(el => el.classList.toggle('dark-mode', isDark));
-
-    localStorage.setItem('theme', isDark ? 'dark' : 'light');
-    });
-
-        const text = "O Meu Portfólio";
-        let i = 0;
-        const speed = 100;
-
-        function typeEffect() {
-            if (i < text.length) {
-                document.getElementById('typed-text').textContent += text.charAt(i);
-                i++;
-                setTimeout(typeEffect, speed);
-            }
-        }
-        typeEffect();
-
-        document.querySelector('#about').classList.toggle('dark-mode');
-
-        function animateSkills() {
-        const skills = document.querySelectorAll('.progress div');
-        const section = document.querySelector('.skills');
-        const sectionPosition = section.getBoundingClientRect().top;
-        const screenPosition = window.innerHeight / 1.3; // Ajusta para quando ativar
-
-        if (sectionPosition < screenPosition) {
-            skills.forEach(skill => {
-                skill.style.width = skill.getAttribute('data-width'); // Define a largura real
-            });
-        }
-    }
-
-    window.addEventListener('scroll', animateSkills);
-
 </script>
 
     <!-- Construction modal (animated) -->
@@ -751,7 +788,6 @@
     }
     </script>
 
-    </html>
 
 <script>
 (function(){
@@ -779,3 +815,5 @@
   }, {passive: true});
 })();
 </script>
+</body>
+</html>

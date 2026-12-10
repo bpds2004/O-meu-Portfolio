@@ -20,34 +20,14 @@
     <h1>Descarregar app-debug.apk</h1>
     <p>Se pretender ver todo o funcionamento da <strong>MedTech</strong> no seu dispositivo Android, pode descarregar o ficheiro APK abaixo e instalá-lo manualmente. Certifique-se de permitir a instalação de aplicações de fontes desconhecidas nas definições do seu dispositivo.</p>
     <div class="actions">
-      <a id="downloadBtn" class="btn" href="app-debug.apk" download>Descarregar APK</a>
+      <a id="downloadBtn" class="btn" href="https://github.com/bpds2004/O-meu-Portfolio/releases/download/medtech-apk/app-debug.apk">Descarregar APK</a>
       <button id="closeBtn" class="btn secondary" type="button">Fechar</button>
     </div>
 
-    <p class="note" id="statusNote">A verificar disponibilidade do ficheiro…</p>
+    <p class="note" id="statusNote">Clique em "Descarregar APK" para iniciar o download (cerca de 100 MB).</p>
   </div>
 
   <script>
-    // Check if app-debug.apk exists (simple HEAD request)
-    (async function(){
-      const btn = document.getElementById('downloadBtn');
-      const note = document.getElementById('statusNote');
-      try{
-        const res = await fetch('app-debug.apk', {method:'HEAD'});
-        if (!res.ok) {
-          btn.style.pointerEvents = 'none';
-          btn.style.opacity = '.5';
-          note.textContent = 'Ficheiro não encontrado no servidor. Coloque "app-debug.apk" na raiz do repositório.';
-        } else {
-          note.textContent = 'Clique em "Descarregar APK" para iniciar o download.';
-        }
-      }catch(e){
-        btn.style.pointerEvents = 'none';
-        btn.style.opacity = '.5';
-        note.textContent = 'Impossível verificar o ficheiro. Serve uma cópia local do repositório com o APK colocado na raiz.';
-      }
-    })();
-
     // Close button: try to close window, fallback to navigating to site root
     (function(){
       const closeBtn = document.getElementById('closeBtn');
