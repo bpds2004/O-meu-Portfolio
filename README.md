@@ -56,6 +56,9 @@ ASP.NET Core (Razor Pages) · ASP.NET MVC · Entity Framework Core · React · V
 ### 🧰 Tools & DevOps
 Git · GitHub Actions · Azure DevOps · Docker · Coolify · Cloudflare · Postman
 
+### 🤖 Generative AI
+Claude Code · Codex · ChatGPT — daily use of coding agents across the whole cycle (analysis, implementation, code review, tests and documentation), with per-project instructions, one task per branch and pull request, automated tests and human review before anything is merged.
+
 ---
 
 ## 🚀 UTAD Projects (all in production)
